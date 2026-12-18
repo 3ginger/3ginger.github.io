@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Preview a video on your device and check its duration, dimensions and file size. Learn how the two Gurov Studio desktop apps use TikTok.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Local video preview | Gurov Studio</title>
+<link rel="icon" href="./skull.png">
+<link rel="stylesheet" href="./style.css">
+<script src="preview.js" defer></script>
+</head>
+<body>
+<header><a href="./" class="home"><img src="./skull.png" alt="" width="44" height="44">Gurov Studio</a><nav aria-label="Policies"><a href="./terms/">Terms of Service</a><a href="./privacy/">Privacy Policy</a></nav></header>
+<main>
+<section class="hero"><div>
+<p class="eyebrow">Video preview / On this device</p>
+<h1>Check your clip<br>before sharing.</h1>
+<p class="lead">Play a video and check its dimensions, duration and file size. Your clip stays on this device.</p>
+<input class="file" type="file" accept="video/*" id="file"><label class="action" for="file"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V3m-6 6 6-6 6 6M4 15v5h16v-5"/></svg><span id="choose">Choose a video</span></label>
+<button type="button" id="reset" hidden>Clear preview</button>
+<p class="hint">No sign-in or upload required.</p><p id="info" role="status"></p><noscript>Enable JavaScript to preview a video locally.</noscript>
+</div>
+<div class="monitor" id="monitor"><div class="bar"><span>Preview</span><span id="status">No clip selected</span></div>
+<div class="screen"><img src="skull.png" alt="" width="1080" height="1080"><video id="video" controls playsinline preload="metadata" aria-label="Selected video" hidden></video></div>
+<div class="strip" aria-hidden="true"><i class="w1"></i><i class="w6"></i><i class="w8"></i><i class="w8"></i><i class="w5"></i><i class="w1"></i><i class="w4"></i><i class="w5"></i><i class="w4"></i><i class="w2"></i><i class="w1"></i><i class="w1"></i><i class="w2"></i><i class="w3"></i><i class="w3"></i><i class="w1"></i><i class="w4"></i><i class="w7"></i><i class="w7"></i><i class="w5"></i><i class="w1"></i><i class="w6"></i><i class="w9"></i><i class="w8"></i><i class="w5"></i><i class="w1"></i><i class="w5"></i><i class="w7"></i><i class="w6"></i><i class="w4"></i><i class="w1"></i><i class="w3"></i><i class="w3"></i><i class="w2"></i><i class="w1"></i><i class="w1"></i><i class="w3"></i><i class="w4"></i><i class="w5"></i><i class="w4"></i><i class="w1"></i><i class="w5"></i><i class="w8"></i><i class="w8"></i><i class="w5"></i><i class="w2"></i><i class="w6"></i><i class="w8"></i><i class="w8"></i><i class="w4"></i><i class="w2"></i><i class="w4"></i><i class="w5"></i><i class="w4"></i><i class="w2"></i><i class="w1"></i><i class="w1"></i><i class="w2"></i><i class="w3"></i><i class="w3"></i><i class="w1"></i><i class="w4"></i><i class="w7"></i><i class="w7"></i><i class="w5"></i></div></div></section>
+<section class="copy" id="desktop"><p class="eyebrow">Desktop apps / Private testing</p><h2>Two separate workspaces</h2>
+<p>The desktop apps are being tested with designated accounts. This web preview is independent of both. Choosing a file here never sends it to TikTok.</p>
+<div class="cols"><div><h3>Gurov Stack Studio</h3><p>Prepares original videos for the Gurov Stack brand. The desktop app checks the connected TikTok username and account ID before a handoff.</p></div>
+<div><h3>Gurov Personal Studio</h3><p>Uses a separate TikTok connection for personal clips. The personal profile has its own permissions and stays outside the brand’s publishing queue.</p></div></div></section>
+<section class="copy"><p class="eyebrow">TikTok integration</p><h2>How a handoff works</h2><p>In the desktop test, you sign in on TikTok and review the permissions requested by the selected app. The app checks which profile you connected. Cancel if the app name or account is wrong.</p>
+<p>When inbox delivery is available and you approve a clip, the app sends it to TikTok. Open the notification in your TikTok inbox, check the video, add a caption and choose who can see it. You decide whether to tap Post. Public posting is unavailable in the sandbox.</p>
+<p>For playback help, try an MP4 file encoded with H.264. For other questions, <a href="https://github.com/3ginger/3ginger.github.io/issues">open a support issue</a> without attaching private media or login details.</p></section>
+</main>
+<footer><span>© 2026 Gurov Studio</span><a href="https://github.com/3ginger/3ginger.github.io/issues">Support on GitHub</a><nav aria-label="Footer"><a href="./terms/">Terms of Service</a><a href="./privacy/">Privacy Policy</a></nav></footer>
+</body>
+</html>
